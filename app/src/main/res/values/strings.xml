@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Affirmations</string>
+    <string name="affirmation1">I am strong and resilient.</string>
+    <string name="affirmation2">I believe in myself and my abilities.</string>
+    <string name="affirmation3">I am capable of achieving great things.</string>
+    <string name="affirmation4">Every day is a fresh start.</string>
+    <string name="affirmation5">I choose to be happy and grateful.</string>
+    <string name="affirmation6">I am worthy of love and respect.</string>
+    <string name="affirmation7">I trust the journey of my life.</string>
+    <string name="affirmation8">I am surrounded by abundance.</string>
+    <string name="affirmation9">I radiate confidence and positivity.</string>
+    <string name="affirmation10">I embrace change and growth.</string>
+</resources>
